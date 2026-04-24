@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family:"Android" ;
+    src: url("fontes/idroid.otf") format(opentype);
+    font-weight: normal;
+}
+
+:root{
+   --fonte-destaque: "Bebas Neue", sans-serif;
+   --fonte-padrão:  Arial, Helvetica, sans-serif;
+   --fonte-android: "Android", sans-serif;
+   --cor0: #D9C1F5 ;
+   --cor1: #F598E2 ;
+   --cor2: #E198F5 ;
+   --cor3: #A498F5 ;
+   --cor4: #F593A6 ;
+   --cor5: #C413F5 ;
+}
+
+body{
+    background-color: var(--cor2);
+}
+
+header{
+    background: linear-gradient(to bottom, var(--cor0), var(--cor3));
+    height: 180px;
+    text-align: center;
+    padding-top: 40px;
+}
+
+h1{
+    font-family: var(--fonte-destaque);
+    color: var(--cor5) ;
+    font-size: 40px;
+    text-shadow: -2px 2px 20px #0c0c0c;
+}
+
+ header p{
+    font-family: var(--fonte-padrão);
+    color: var(--cor5);
+    text-shadow: 1px -2px 2px #0c0c0c;
+    font-size: 20px;
+    width: 500px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+nav{
+    background-color: var(--cor0);
+    padding: 15px;
+    box-shadow: 7px 6px 19px 3px #ff00ff;
+}
+ 
+nav a{
+    color: var(--cor5);
+    font-weight: bold;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: var(--fonte-padrao);
+    border-radius: 8px;
+    transition-duration: 1s;
+}
+ 
+nav a:hover{
+    background-color: var(--cor2)
+}
+
+nav a :hover{
+    background-color: var(--cor2);
+}
+
+main{
+    background-color: var(--cor3);
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 3px 3px 13px 0px black;
+}
+
+main h1{
+    font-family: var(--fonte-android);
+    color: var(--cor2);
+    text-align: center;
+}
+
+main p{
+    font-size: 17px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 30px;
+    margin: 20px 0;
+}
+
+main strong{
+    color: var(--cor5);
+}
+main h2{
+    font-family: var(--fonte-android);
+    color: var(--cor5);
+    background-image: linear-gradient(to right, var(--cor1), transparent);
+}
+main a{
+    text-decoration: none;
+    color: var(--cor0);
+    background-color: var(--cor4);
+    font-weight: bold;
+    padding: 3px 7px;
+}
+
+main a :hover{
+    text-decoration: underline;
+    color: var(--cor2)
+}
+
+.link::after{
+    content: "\1F517";
+}
+
+main img{
+    width: 100%;
+}
+
+.img-pequena{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+
+.video{
+    background-color: var(--cor2);
+    padding: 20px;
+    margin: 0px -20px 30px -20px;
+}
+
+.video iframe{
+    width: 100%;
+}
+
+aside{
+    background-color: var(--cor2);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 4px 12px 0px #ff00ff;
+}
+aside h3{
+    background-color: var(--cor1);
+    color: var(--cor5);
+    margin: -10px;
+    border-radius: 10px 10px 0px 0px;
+    padding: 10px;
+}
+
+aside ul{
+    columns: 2;
+    list-style-type: "\1F7E3";
+    list-style-position: inside;
+}
+
+footer {
+    background-color: #F598E2;
+    color: var(--cor5);
+    font-weight: bold;
+    text-align: center;
+}
+
+footer a{
+    ooter a{
+    text-decoration: none;
+    color: var(--cor1);
+    font-weight: bold;
+}
+}
+
+footer a:hover{
+    color: #A498F5;
+    text-decoration: underline;
+}
